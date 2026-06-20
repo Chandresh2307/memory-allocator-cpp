@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Custom Memory Allocator — C++
 
 A custom heap memory allocator built from scratch in C++, implementing the core logic behind `malloc()` and `free()` — including block splitting, free-list coalescing, and three allocation strategies.
@@ -135,3 +136,6 @@ Stats:
 - Libraries: **STL only** (vector, chrono, string)
 - Build: **g++ / Makefile**
 - OS: Windows (MinGW) / Linux / Mac
+=======
+# memory-allocator-cpp
+>>>>>>> 0345552627e8af53d128956cffc0bc5d2f0ccdde
